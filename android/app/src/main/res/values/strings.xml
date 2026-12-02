@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">NSIT Portal</string>
+    <string name="tab_home">Portal</string>
+    <string name="tab_notices">Notices</string>
+    <string name="error_title">Couldn\u2019t load the page</string>
+    <string name="error_body">Check your internet connection and try again.</string>
+    <string name="retry">Retry</string>
+</resources>

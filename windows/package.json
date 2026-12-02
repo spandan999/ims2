@@ -1,0 +1,24 @@
+{
+  "name": "nsit-portal",
+  "productName": "NSIT Portal",
+  "version": "1.0.0",
+  "description": "Clean desktop shell for the NSIT student portal and notices",
+  "main": "main.js",
+  "author": "NSIT Portal",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --publish never"
+  },
+  "devDependencies": {
+    "electron": "^31.3.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.nsit.portal",
+    "productName": "NSIT Portal",
+    "files": ["main.js", "preload.js", "ui/**/*"],
+    "win": { "target": ["portable", "nsis"] },
+    "nsis": { "oneClick": true, "perMachine": false }
+  }
+}

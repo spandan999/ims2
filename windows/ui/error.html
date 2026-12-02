@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'">
+<title>Error</title>
+<style>
+  :root { --bg:#ffffff; --fg:#1b1f2a; --muted:#6b7280; --brand:#1e3a8a; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#161a23; --fg:#e8eaf0; --muted:#9aa3b2; --brand:#8ab4ff; } }
+  body { margin:0; height:100vh; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+    font:15px "Segoe UI", system-ui, sans-serif; text-align:center; }
+  h1 { font-size:22px; font-weight:600; margin:0 0 8px; }
+  p { color:var(--muted); margin:0 0 20px; }
+  small { display:block; margin-top:16px; color:var(--muted); font-size:12px; }
+  button { border:0; border-radius:8px; padding:10px 22px; font:inherit; font-weight:500; cursor:pointer;
+    background:var(--brand); color:var(--bg); }
+</style>
+</head>
+<body>
+  <div>
+    <h1>Couldn’t load the page</h1>
+    <p>Check your internet connection and try again.</p>
+    <button id="retry">Retry</button>
+    <small id="detail"></small>
+  </div>
+  <script src="error.js"></script>
+</body>
+</html>
